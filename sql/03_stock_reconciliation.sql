@@ -1,0 +1,6 @@
+"product_code","product_name","opening_stock","total_purchased","total_sold","expected_closing_stock","recorded_closing_stock","stock_difference","stock_status"
+"P001","Rice_Bag_25kg","100.00","145.00","51.00","194.00","152.00","-42.00","MISMATCH"
+"P002","Wheat_Bag_25kg","80.00","155.00","26.00","209.00","174.00","-35.00","MISMATCH"
+"P003","Sugar_Bag_10kg","120.00","195.00","41.00","274.00","164.00","-110.00","MISMATCH"
+"P004","Oil_Can_5L","50.00","90.00","14.00","126.00","95.00","-31.00","MISMATCH"
+"P005","Tea_Pack_1kg","200.00","340.00","75.00","465.00","440.00","-25.00","MISMATCH"

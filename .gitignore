@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Business input data
+input/
+
+# Generated reports
+output/
+*.xlsx
+
+# Temporary files
+*.log
+*.tmp
+
+# Power BI temporary files
+*.tmp
+
+# Database credentials
+python/connection.py
